@@ -1,0 +1,20 @@
+{
+	"id": "vault-knowledge-quiz",
+	"name": "Vault Knowledge Quiz",
+	"version": "1.0.0",
+	"changes": [],
+	"tip": "Run Start active-recall quiz from the command palette to practice multiple-choice and fill-in-the-blank questions extracted from your notes.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Vault Knowledge Quiz is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "bases-editorial-calendar",
+			"name": "Bases Editorial Calendar",
+			"blurb": "Plan multi-channel publishing schedules over Bases files with status lanes and word-count targets."
+		},
+		{
+			"id": "bases-team-standup",
+			"name": "Bases Team Standup",
+			"blurb": "Track async daily standups and blockers over Bases files with Yesterday, Today, and Blocker templates."
+		}
+	]
+}
